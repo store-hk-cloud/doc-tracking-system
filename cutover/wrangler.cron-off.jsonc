@@ -1,0 +1,12 @@
+{
+  // Worker cron ตัวเดิมแต่ไม่มีตารางเวลา (ไม่ลบ Worker เพื่อให้ CRON_SECRET ยังอยู่) — ย้อนกลับด้วย `npm run deploy:cron`
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "doc-tracking-cron",
+  "account_id": "c926e9b2548989db0471228738765cef",
+  "main": "../cloudflare/cron-worker.ts",
+  "compatibility_date": "2026-09-22",
+  "triggers": { "crons": [] },
+  "vars": {
+    "CRON_TARGET_URL": "https://doc-tracking-system.store-hk.workers.dev"
+  }
+}

@@ -3,7 +3,7 @@ import nextTypescript from "eslint-config-next/typescript";
 
 export default [
   { ignores: ['.open-next/**', '.wrangler/**', 'cloudflare-env.d.ts', 'desktop/web/**', 'desktop/full-web/**', 'build/desktop/**',
-    'supabase/functions/desktop-api/**', 'supabase/functions/desktop-device-auth/**'] },
+    'supabase/functions/desktop-api/**', 'supabase/functions/desktop-device-auth/**', 'cutover/**'] },
   ...nextCoreWebVitals,
   ...nextTypescript,
   {

@@ -59,3 +59,6 @@ cloudflare-env.d.ts
 # Generated Supabase Edge bundles
 /supabase/functions/desktop-api/
 /supabase/functions/desktop-device-auth/
+
+# ไฟล์ที่ supabase CLI สร้างตอน deploy จากโฟลเดอร์ cutover
+cutover/supabase/.temp/

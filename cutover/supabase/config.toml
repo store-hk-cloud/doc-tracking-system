@@ -1,0 +1,9 @@
+project_id = "doc-tracking"
+
+[functions.desktop-api]
+verify_jwt = false
+entrypoint = "./functions/desktop-api/index.js"
+
+[functions.desktop-device-auth]
+verify_jwt = false
+entrypoint = "./functions/desktop-device-auth/index.js"

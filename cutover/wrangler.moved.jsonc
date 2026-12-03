@@ -1,0 +1,9 @@
+{
+  // deploy ทับ Worker ตัวจริงด้วยชื่อเดิม — ย้อนกลับด้วย `npm run deploy` ที่ราก repo
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "doc-tracking-system",
+  "account_id": "c926e9b2548989db0471228738765cef",
+  "main": "moved-worker.js",
+  "compatibility_date": "2026-09-22",
+  "workers_dev": true
+}
